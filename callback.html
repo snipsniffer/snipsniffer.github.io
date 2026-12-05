@@ -1,0 +1,4 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>snipsniffer</title><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px}code{display:block;word-break:break-all;background:#eee;padding:12px}</style></head><body>
+<h1>Connected</h1><p>Copy this code back to your terminal:</p><code id="c"></code>
+<script>const p=new URLSearchParams(location.search);document.getElementById("c").textContent=p.get("code")||("Error: "+(p.get("error_description")||p.get("error")||"no code"));</script>
+</body></html>
